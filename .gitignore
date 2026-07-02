@@ -1,0 +1,53 @@
+# ============================================================
+# FindIt - Lost & Found Application .gitignore
+# ============================================================
+
+# ------ Sensitive Configuration ------
+# Database credentials — copy config/database.example.php and fill in your own
+config/database.php
+
+# ------ User Uploaded Files ------
+# Exclude real uploaded images; keep folder structure via .gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# ------ Environment / Secret Files ------
+.env
+.env.local
+.env.*.local
+*.env
+
+# ------ PHP / Server Logs ------
+*.log
+error_log
+php_errorlog
+
+# ------ OS & IDE Junk ------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# JetBrains (PhpStorm, etc.)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ------ Composer / Vendor (if added later) ------
+vendor/
+composer.lock
+
+# ------ Node (if added later) ------
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# ------ Misc ------
+*.swp
+*.swo
+*~
